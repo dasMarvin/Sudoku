@@ -23,6 +23,7 @@ Die App soll es ermöglichen, verschiedene Sudokus auf einem Android-Gerät zu s
 1. das Spielen von Sudokus in verschiedenen Schwierigkeitsgraden (6x6, 9x9 oder 16x16)
 2. das Spielen eines täglichen "Challange Sudoku"
 3. das Vergleichen der Zeiten zum Ausfüllen mit sich selber (vergangenheit) oder anderen Spielern, die die daily challange spielen
+4. das Einsehen der Spieldaten von allen Sudokus (z.B. wie viele Sudokus insgesamt schon gespielt wurden (pro schwierigkeit), duchschnittliche Spielzeit, etc.)
 
 ### Funktionale Anforderungen
 
