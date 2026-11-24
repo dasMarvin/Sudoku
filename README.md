@@ -25,3 +25,18 @@ Das Spielfeld und die Notizen verwenden unveränderliche Kotlin-Collections
 (`kotlinx.collections.immutable`). Änderungen erzeugen mit `copy` und den
 Collection-Methoden wie `set`, `add` oder `remove` neue Objekte. Aktuell
 erstellt das Modell keine Rätsel.
+
+## Beispiel-Sudoku
+
+Für Tests und die spätere UI steht ein festes 9×9-Sudoku mit 32 Vorgaben unter
+`SampleSudokus.standard9x9` bereit:
+
+```kotlin
+import com.example.sudoku.data.sample.SampleSudokus
+
+val sudoku = SampleSudokus.standard9x9
+```
+
+Es enthält die vollständige Lösung, beginnt ohne Spielereingaben und hat genau
+eine Lösung. Die App zeigt es beim Start an; Eingaben sind in der Ansicht noch
+nicht möglich.

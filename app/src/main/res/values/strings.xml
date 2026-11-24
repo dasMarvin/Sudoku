@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">Sudoku</string>
+    <string name="sudoku_empty_cell">Zeile %1$d, Spalte %2$d, leer</string>
+    <string name="sudoku_given_cell">Zeile %1$d, Spalte %2$d, Vorgabe %3$d</string>
+    <string name="sudoku_entered_cell">Zeile %1$d, Spalte %2$d, Eingabe %3$d</string>
 </resources>
