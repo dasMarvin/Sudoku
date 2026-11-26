@@ -9,15 +9,6 @@
 
 - https://github.com/dasMarvin/Sudoku
 
-// nicht betrachten
-screenshots vom layout
-architektur, welche repos welche view models, superbase etc
-spielermanagemant, usermanagement
-
-user-friendly und perfermance raus
-"backend fertig" viel zu unkonkret
-// bis hier
-
 ## (1) Thema, Kontext und Idee
 
 Die App ermöglicht es, Sudokus auf einem Android-Gerät zu spielen. Geplant sind Spielfelder in den Größen 6x6, 9x9 und 16x16 sowie verschiedene Schwierigkeitsgrade.
